@@ -81,7 +81,7 @@
 
 #### 🪙 [GoldAlpha — Gold Price Prediction System](https://goldalpha.netlify.app/)
 
-**Machine Learning-Based Indian Gold Price Forecasting** · [Live Demo](https://goldalpha.netlify.app/)
+**Machine Learning-Based Indian Gold Price Forecasting** · [Live Demo](https://goldalphaa.netlify.app/)
 
 - **Tech Stack:** Python, Machine Learning, React, TypeScript, Vite, Supabase, GitHub Actions
 - Built an automated system that forecasts Indian MCX gold prices 30 days ahead by combining global gold prices, USD/INR exchange rates, macroeconomic indicators, and market-regime analysis.
