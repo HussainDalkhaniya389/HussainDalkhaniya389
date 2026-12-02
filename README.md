@@ -1,3 +1,4 @@
+
 # Hi there, I'm Hussain Dalkhaniya 👋
 
 **Full Stack Developer | AI/ML Undergraduate**  
@@ -79,6 +80,16 @@
 
 ### 🚀 Featured Projects
 
+#### 🤖 [Aura Voice Agent](https://auravoiceagent.vercel.app/)
+
+**AI-Powered Voice Agent Application** · [Live Demo](https://auravoiceagent.vercel.app/)
+
+- **Tech Stack:** AI/LLM Integration, Voice AI, React, JavaScript, API Integration
+- Built an AI-powered voice agent application that enables natural, conversational interactions through a voice-based interface.
+- Integrated AI capabilities to process user input and generate intelligent, context-aware responses.
+- Developed an interactive application interface focused on seamless voice interactions and user experience.
+- Explored practical applications of conversational AI and real-time voice-based automation.
+
 #### 🪙 [GoldAlpha — Gold Price Prediction System](https://goldalpha.netlify.app/)
 
 **Machine Learning-Based Indian Gold Price Forecasting** · [Live Demo](https://goldalphaa.netlify.app/)
@@ -124,10 +135,12 @@
 ### 💼 Experience
 
 **Full Stack Developer Intern — Ignito Corporation**
+
 - Worked with modern full-stack technologies, including Next.js, React, Go, and Supabase.
 - Contributed to frontend interfaces and backend-integrated application workflows.
 
 **Software Developer Intern — Senkusha Solution LLP**
+
 - Developed an email-receipt data processing workflow for transaction data from food delivery platforms.
 - Processed data for analysis and created Power BI dashboards to support business reporting.
 
